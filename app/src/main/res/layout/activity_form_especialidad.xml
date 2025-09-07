@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="center"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ESPECIALIDAD"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/titulo_formulario"
+            android:layout_marginBottom="16dp"
+            android:layout_marginTop="50dp"
+            android:layout_gravity="center"/>
+
+        <EditText
+            android:id="@+id/etNombreEspecialidad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_input"
+            android:padding="12dp"
+            android:hint="Nombre de la especialidad"
+            android:layout_marginTop="24dp"
+            android:textColor="@color/text_primary_light"
+            android:textColorHint="@color/text_secondary_light"/>
+
+        <Button
+            android:id="@+id/btnGuardarEspecialidad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guardar"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/boton_bg"
+            android:textColor="@color/button_text"/>
+    </LinearLayout>
+</ScrollView>

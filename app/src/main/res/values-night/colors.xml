@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores generales adaptados al modo oscuro -->
+    <color name="purple">#BB86FC</color>
+    <color name="card_background_light">#1E1E1E</color>
+    <color name="text_primary_light">#393D42</color>
+    <color name="text_secondary_light">#BBBBBB</color>
+    <color name="button_text">#000000</color>
+    <color name="login_title_text">#FFFFFF</color> <!-- Blanco para modo oscuro -->
+    <color name="login_subtitle_text">#CCCCCC</color> <!-- Gris claro o blanco si prefieres -->
+    <color name="link_forgot_password">#FFFFFF</color> <!-- Blanco -->
+    <color name="button_background">#FFFFFF</color> <!-- Blanco -->
+    <color name="link_register_text">#FFFFFF</color> <!-- Blanco -->
+    <color name="dashboard_button_bg">#FFFFFF</color> <!-- sigue blanco -->
+    <color name="dashboard_button_text">#2C3E50</color>
+    <color name="titulo_doctores">#FFFFFF</color>
+    <!-- Íconos y elementos visuales con sufijo _light -->
+    <color name="icon_color_light">#90CAF9</color>
+    <color name="sun_fill_color_light">#FFF8E1</color>
+    <color name="moon_fill_color_light">#263238</color>
+    <color name="star_color_light">#FFEB3B</color>
+    <color name="text_title">#FFFFFF</color> <!-- Blanco para modo oscuro -->
+    <color name="fab_color">#444444</color> <!-- gris oscuro -->
+    <color name="titulo_formulario">#FFFFFF</color>
+    <color name="etiqueta_formulario">#FFFFFF</color>
+    <color name="input_text">#2C3E50</color>     <!-- texto más oscuro sobre blanco -->
+    <color name="input_hint">#CCCCCC</color>
+    <color name="boton_bg">#FFFFFF</color>        <!-- blanco -->
+
+
+    <!-- Colores generales (sin sufijos, también usados directamente) -->
+    <color name="icon_color">#90CAF9</color>
+    <color name="sun_fill_color">#FFF8E1</color>
+    <color name="moon_fill_color">#263238</color>
+    <color name="star_color">#FFEB3B</color>
+    <color name="background_light">#000000</color> <!-- negro puro -->
+    <color name="hint_text_color">#6A6E73</color> <!-- O incluso #F5F5F5 si lo quieres más claro -->
+ <!-- Gris claro para modo oscuro -->
+
+
+    <!-- COLORES NECESARIOS para evitar errores de linking -->
+    <color name="purple_dark">#BB86FC</color>
+    <color name="textColor">#FFFFFF</color>
+    <color name="background">#121212</color>
+</resources>

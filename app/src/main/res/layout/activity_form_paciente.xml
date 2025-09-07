@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@color/background_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="center"
+        android:gravity="center"
+        >
+
+        <!-- Título -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PACIENTE"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/titulo_formulario"
+            android:layout_marginBottom="16dp"
+            android:layout_marginTop="30dp"/>
+
+        <!-- Imagen de perfil -->
+        <ImageView
+            android:id="@+id/imgPreviewPaciente"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_baseline_person_24"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Botón seleccionar foto -->
+        <Button
+            android:id="@+id/btnSeleccionarFotoPaciente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seleccionar foto"
+            android:backgroundTint="@color/boton_bg"
+            android:textColor="@color/button_text"
+
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Campo nombre -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nombre"
+            android:textSize="16sp"
+            android:textColor="@color/titulo_formulario"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+        <EditText
+            android:id="@+id/etNombrePaciente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre completo"
+            android:padding="12dp"
+            android:background="@drawable/bg_input"
+            android:textColor="@color/text_primary_light"
+            android:textColorHint="@color/text_secondary_light"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Campo contacto -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Telefono"
+            android:textSize="16sp"
+            android:textColor="@color/titulo_formulario"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+        <EditText
+            android:id="@+id/etContactoPaciente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Teléfono"
+            android:padding="12dp"
+            android:background="@drawable/bg_input"
+            android:textColor="@color/text_primary_light"
+            android:textColorHint="@color/text_secondary_light"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Botón guardar -->
+        <Button
+            android:id="@+id/btnGuardarPaciente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guardar"
+            android:backgroundTint="@color/boton_bg"
+            android:textColor="@color/button_text"
+            android:layout_marginBottom="24dp"/>
+    </LinearLayout>
+</ScrollView>

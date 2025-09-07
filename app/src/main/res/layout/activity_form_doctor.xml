@@ -1,0 +1,112 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="center"
+         android:gravity="center"
+        >
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DOCTOR"
+            android:layout_gravity="center"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/titulo_formulario"
+            android:layout_margin="50dp"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Doctor"
+            android:textSize="16sp"
+            android:textColor="@color/etiqueta_formulario"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:background="@android:color/transparent"/>
+        <EditText
+            android:id="@+id/etNombreDoctor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre del doctor"
+            android:padding="12dp"
+            android:background="@drawable/bg_input"
+            android:textColor="@color/text_primary_light"
+            android:textColorHint="@color/text_secondary_light"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Especialidad"
+            android:textSize="16sp"
+            android:textColor="@color/etiqueta_formulario"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:background="@android:color/transparent"/>
+        <AutoCompleteTextView
+            android:id="@+id/autoEspecialidad"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Escribe para buscar especialidades..."
+            android:padding="12dp"
+            android:background="@drawable/bg_input"
+            android:completionThreshold="1"
+            android:textColor="@color/text_primary_light"
+            android:textColorHint="@color/text_secondary_light"/>
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Horario"
+            android:textSize="16sp"
+            android:textColor="@color/etiqueta_formulario"
+            android:textStyle="bold"
+            android:background="@android:color/transparent"/>
+        <EditText
+            android:id="@+id/etHorariosDoctor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Horarios disponibles"
+            android:padding="12dp"
+            android:background="@drawable/bg_input"
+            android:layout_marginTop="16dp"
+            android:textColor="@color/text_primary_light"
+            android:textColorHint="@color/text_secondary_light"/>
+
+        <Button
+            android:id="@+id/btnSeleccionarFotoDoctor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seleccionar foto"
+            android:backgroundTint="@color/boton_bg"
+            android:textColor="@color/button_text"
+            android:layout_marginTop="16dp"/>
+        <ImageView
+            android:id="@+id/imgPreviewDoctor"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:visibility="gone"
+            android:scaleType="centerCrop"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnGuardarDoctor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guardar"
+            android:backgroundTint="@color/boton_bg"
+            android:textColor="@color/button_text"
+            android:layout_marginTop="24dp"/>
+
+    </LinearLayout>
+</ScrollView>
