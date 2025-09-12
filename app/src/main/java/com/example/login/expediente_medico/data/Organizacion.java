@@ -3,6 +3,7 @@ package com.example.login.expediente_medico.data;
 import androidx.room.Entity;
 import androidx.room.PrimaryKey;
 import androidx.annotation.NonNull;
+import com.google.gson.annotations.SerializedName;
 
 @Entity(tableName = "organizaciones")
 public class Organizacion {
@@ -11,12 +12,15 @@ public class Organizacion {
     public int id;
 
     @NonNull
+    @SerializedName("correo")
     public String correo;
 
     @NonNull
+    @SerializedName("nit")
     public String nit;
 
     @NonNull
+    @SerializedName("password")
     public String contrasena;
 
     // Constructor
