@@ -5,7 +5,6 @@ import androidx.room.Room;
 import androidx.room.RoomDatabase;
 import android.content.Context;
 
-
 import com.example.login.expediente_medico.data.Doctor;
 import com.example.login.expediente_medico.data.DoctorDao;
 import com.example.login.expediente_medico.data.Paciente;
@@ -20,6 +19,8 @@ import com.example.login.expediente_medico.data.Cita;
 import com.example.login.expediente_medico.data.CitaDao;
 import com.example.login.expediente_medico.data.RegistroMedico;
 import com.example.login.expediente_medico.data.RegistroMedicoDao;
+import com.example.login.expediente_medico.data.Organizacion;
+import com.example.login.expediente_medico.data.OrganizacionDao;
 
 
 // clase de base de datos principal de Room
@@ -27,14 +28,14 @@ import com.example.login.expediente_medico.data.RegistroMedicoDao;
         entities = { Usuario.class, Doctor.class,
                 Paciente.class , Especialidad.class,
                 Consultorio.class, Cita.class,
-                RegistroMedico.class},
+                RegistroMedico.class, Organizacion.class},
         version = 6,
         exportSchema = false
 )
 
 public abstract class AppDatabase extends RoomDatabase {
 
-    private static final String NOMBRE_BD = "citas_medicas_db";
+    private static final String NOMBRE_BD = "nova_salud_db";
     private static AppDatabase INSTANCIA;
 
     /*
@@ -72,6 +73,11 @@ public abstract class AppDatabase extends RoomDatabase {
         Obtiene el DAO de registro medico
      */
     public abstract RegistroMedicoDao registroMedicoDao();
+
+    /*
+        Obtiene el DAO de organización
+     */
+    public abstract OrganizacionDao organizacionDao();
 
     public static synchronized AppDatabase obtenerInstancia(Context contexto) {
         if (INSTANCIA == null) {

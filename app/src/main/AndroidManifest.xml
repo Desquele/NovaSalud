@@ -13,6 +13,10 @@
         android:theme="@style/Theme.Expediente_Medico"
         tools:targetApi="31">
         <activity
+            android:name=".ui.RegistrarOrganizacionActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
@@ -21,24 +25,19 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-
         <activity android:name=".ui.HomeActivity" />
-        <activity android:name=".ui.DoctoresActivity"/>
-        <activity android:name=".ui.DoctorFormActivity"/>
+        <activity android:name=".ui.DoctoresActivity" />
+        <activity android:name=".ui.DoctorFormActivity" />
         <activity android:name=".ui.PacientesActivity" />
         <activity android:name=".ui.PacienteFormActivity" />
-        <activity android:name=".ui.EspecialidadesActivity"/>
-        <activity android:name=".ui.EspecialidadFormActivity"/>
-        <activity android:name=".ui.ConsultoriosActivity"/>
-        <activity android:name=".ui.ConsultorioFormActivity"/>
-        <activity android:name=".ui.CitasActivity"/>
-        <activity android:name=".ui.CitaFormActivity"/>
-        <activity android:name=".ui.ExpedienteActivity"/>
-        <activity android:name=".ui.RegistroFormActivity"/>
-
-
-
-
+        <activity android:name=".ui.EspecialidadesActivity" />
+        <activity android:name=".ui.EspecialidadFormActivity" />
+        <activity android:name=".ui.ConsultoriosActivity" />
+        <activity android:name=".ui.ConsultorioFormActivity" />
+        <activity android:name=".ui.CitasActivity" />
+        <activity android:name=".ui.CitaFormActivity" />
+        <activity android:name=".ui.ExpedienteActivity" />
+        <activity android:name=".ui.RegistroFormActivity" />
     </application>
 
 </manifest>

@@ -67,5 +67,9 @@ public class HomeActivity extends AppCompatActivity {
         findViewById(R.id.btnExpediente).setOnClickListener(v ->
                 startActivity(new Intent(this, ExpedienteActivity.class))
         );
+        findViewById(R.id.btnOrganizaciones).setOnClickListener(v ->
+                startActivity(new Intent(this, RegistrarOrganizacionActivity.class))
+        );
+
     }
 }

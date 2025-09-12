@@ -42,4 +42,5 @@
     <color name="icon_color">#FF6B35</color>
     <color name="sun_fill_color">#FFF3E0</color>
     <color name="moon_fill_color">#263238</color>
+    <color name="color_botones">#35037B</color>
 </resources>

@@ -265,6 +265,40 @@
             </LinearLayout>
         </androidx.cardview.widget.CardView>
 
+        <!-- Botón Organizaciones -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            app:cardBackgroundColor="@color/dashboard_button_bg">
+
+            <LinearLayout
+                android:id="@+id/btnOrganizaciones"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="16dp"
+                android:background="?android:attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Organizaciones"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/dashboard_button_text"
+                    android:background="@android:color/transparent"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+
     </GridLayout>
 
 
